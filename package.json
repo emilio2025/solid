@@ -1,0 +1,16 @@
+{
+  "name": "solid-principles",
+  "version": "1.0.0",
+  "description": "Implementación de principios SOLID: Single Responsibility y Open/Closed",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node index.js"
+  },
+  "keywords": ["solid", "srp", "ocp", "design-patterns"],
+  "author": "Emilio",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
